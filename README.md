@@ -1,1 +1,1 @@
-# first-repo-test
+# first-repo-test فقط برای تست اتصال گیت‌هاب و تاییدیه.
